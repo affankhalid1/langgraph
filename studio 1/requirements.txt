@@ -1,0 +1,6 @@
+langchain-core 
+langchain-community
+langchain-experimental
+langchain-google-genai
+langgraph-prebuilt
+langgraph
